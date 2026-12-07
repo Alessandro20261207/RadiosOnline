@@ -1,95 +1,80 @@
 {
-    "BaseLogoUrl": "",
-    "Stations": [
-        {
-            "Name": "Rádio Saudade FM (Santos/SP)",
-            "StreamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SAUDADE_FMAAC.aac",
-            "LogoUrl": "logo_saudade_fm.png",
-            "LogoDownloadUrl": "https://1drv.ms/i/c/404850767f95cffc/IQC2RxKdrSOgQIdVOyXMPkpXAR_5wW8ZGDl1iZ4YurCFWUE?e=sARkCx"
-        },
-        {
-            "Name": "Rádio JB FM (Rio de Janeiro/RJ)",
-            "StreamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC.aac",
-            "LogoUrl": "logo_jb.png",
-            "LogoDownloadUrl": "https://1drv.ms/i/c/404850767f95cffc/IQAr4WyJe5-jQ7dqDmQumtG1ARN4XDYTCKKs6E4Popoxjxw?e=U9KTM9"
-        },
-        {
-            "Name": "Rádio Só Flashback (São Luiz/MA)",
-            "StreamUrl": "https://stream3.svrdedicado.org/8012/stream",
-            "LogoUrl": "logo_radiosoflashback.png",
-            "LogoDownloadUrl": "https://1drv.ms/i/c/404850767f95cffc/IQDv2FoCT_nWRLij2oxX4GUfASUBcix9jd0sAmuK3pmobd4?e=6rqLK9"
-        },
-        {
-            "Name": "Rádio Alpha FM (São Paulo/SP)",
-            "StreamUrl": "https://ice-br.fabricahost.com.br/play/alphafmsp",
-            "LogoUrl": "logo_alpha_fm.png",
-            "LogoDownloadUrl": "https://1drv.ms/i/c/404850767f95cffc/IQDR86vmWlkJRKCW9DrBpzByAUs1IoDkyvh1B5KTPIe0MAQ?e=h2XlcO"
-        },
-        {
-            "Name": "Rádio Flashback FM (São Paulo/SP)",
-            "StreamUrl": "https://cc6.streammaximum.com:20022/stream?nocache=1787258019277",
-            "LogoUrl": "logo_flashback_fm.png",
-            "LogoDownloadUrl": "https://1drv.ms/i/c/404850767f95cffc/IQAiFLdUA9QjQaYU3zSrt39gARj6ZAXpqOV4ca18bjqtDT4?e=G7UQNB"
-        },
-        {
-            "Name": "Rádio 80 FM (Guarulhos/SP)",
-            "StreamUrl": "https://centova3.transmissaodigital.com:20030/stream",
-            "LogoUrl": "logo_radio80fm.png",
-            "LogoDownloadUrl": "https://1drv.ms/i/c/404850767f95cffc/IQD-DV95mc_-TpadxVJsz3YKARZEQL-369vsOm2kXQsFjTw?e=rPNuJA"
-        },
-        {
-            "Name": "Rádio Studio Flashback (Unaí/MG)",
-            "StreamUrl": "https://stream-204.surfernetwork.com/6gv76f1xruquv",
-            "LogoUrl": "logo_studio_flashback.png",
-            "LogoDownloadUrl": "https://1drv.ms/i/c/404850767f95cffc/IQBeFQFZV6j9TJ-xa-PXPlTRAYyWXDw2XE5ffYFv5GTlcIQ?e=ccZkPu"
-        },
-        {
-            "Name": "Rádio Flashback (São Paulo/SP)",
-            "StreamUrl": "https://servidor27-1.brlogic.com:7012/live",
-            "LogoUrl": "logo_radio_flashback.jpg",
-            "LogoDownloadUrl": "https://1drv.ms/i/c/404850767f95cffc/IQCfS1PhZxWmQYPFtOj-8TFmAUNtuGPvqTzeLuNDqZ5UaXI?e=glqVd8"
-        },
-        {
-            "Name": "Rádio Nostalgia FM (São Paulo/SP)",
-            "StreamUrl": "https://centova3.transmissaodigital.com:20034/;",
-            "LogoUrl": "logo_nostalgia_fm.png",
-            "LogoDownloadUrl": "https://1drv.ms/i/c/404850767f95cffc/IQASDBneLipyTYevhUizxoAWARSCR4MQIhkv4y-XwQbKIgY?e=tZPmIL"
-        },
-        {
-            "Name": "Rádio Invicta FM HD (São Paulo/SP)",
-            "StreamUrl": "https://stream2.svrdedicado.org/8306/stream",
-            "LogoUrl": "logo_invicta_fm.png",
-            "LogoDownloadUrl": "https://1drv.ms/i/c/404850767f95cffc/IQB6XIyNCj6vTaFfUDE4D5GPAUrqaznrGAeHOA_YyqS9TKM?e=XMQRK0"
-        },
-        {
-            "Name": "Rádio Pool FM (São Paulo/SP)",
-            "StreamUrl": "https://radios.poolwebwork.com.br/8010/stream",
-            "LogoUrl": "logo_pool_fm.png",
-            "LogoDownloadUrl": "https://1drv.ms/i/c/404850767f95cffc/IQDo8uVKAvnLSbo2Lvfl8ltOAWbC1DJvSjNO0mjSbnH2FXw?e=PfH0EL"
-        },
-        {
-            "Name": "Rádio Antena1 FM (São Paulo/SP)",
-            "StreamUrl": "https://www.antena1.com.br/stream/stream/1",
-            "LogoUrl": "logo_antena1.png",
-            "LogoDownloadUrl": "https://1drv.ms/i/c/404850767f95cffc/IQBaAFjzg1cpRpxQjIZmrO4WAQ3ry4a8MLCBKVWYy1IQx48?e=O4sUE0"
-        },
-        {
-            "Name": "Rádio Antena1 FM (Linhares/ES)",
-            "StreamUrl": "https://radio.saopaulo01.com.br/9710/stream",
-            "LogoUrl": "logo_antena1.png",
-            "LogoDownloadUrl": "https://1drv.ms/i/c/404850767f95cffc/IQBaAFjzg1cpRpxQjIZmrO4WAQ3ry4a8MLCBKVWYy1IQx48?e=O4sUE0"
-        },
-        {
-            "Name": "Rádio Difusora FM (Colatina/ES)",
-            "StreamUrl": "https://r15.ciclano.io/proxy/zyiradio/stream",
-            "LogoUrl": "logo_difusora_colatina.png",
-            "LogoDownloadUrl": "https://1drv.ms/i/c/404850767f95cffc/IQD0T4pM64eiS5C3WXGkGrQ7AZ1qkyIeUCox-mY_8XsbnKo?e=96Nxyy"
-        },
-        {
-            "Name": "Rádio Atitude FM (Linhares/ES)",
-            "StreamUrl": "https://wms5.webradios.com.br:18952/8952",
-            "LogoUrl": "logo_atitude_fm.png",
-            "LogoDownloadUrl": "https://1drv.ms/i/c/404850767f95cffc/IQDs4yUIuBzxT57nbCfxRYHPATOY6CTU4nAcDiRwdJuFHTc?e=ZrMU8q"
-        }
-    ]
+  "BaseLogoUrl": "https://raw.githubusercontent.com/Alessandro20261207/RadiosOnline/main/",
+  "Stations": [
+    {
+      "Name": "Rádio Saudade FM (Santos/SP)",
+      "StreamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SAUDADE_FMAAC.aac",
+      "LogoUrl": "logo_saudade_fm.png"
+    },
+    {
+      "Name": "Rádio JB FM (Rio de Janeiro/RJ)",
+      "StreamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC.aac",
+      "LogoUrl": "logo_jb.png"
+    },
+    {
+      "Name": "Rádio Só Flashback (São Luiz/MA)",
+      "StreamUrl": "https://stream3.svrdedicado.org/8012/stream",
+      "LogoUrl": "logo_radiosoflashback.png"
+    },
+    {
+      "Name": "Rádio Alpha FM (São Paulo/SP)",
+      "StreamUrl": "https://ice-br.fabricahost.com.br/play/alphafmsp",
+      "LogoUrl": "logo_alpha_fm.png"
+    },
+    {
+      "Name": "Rádio Flashback FM (São Paulo/SP)",
+      "StreamUrl": "https://cc6.streammaximum.com:20022/stream?nocache=1787258019277",
+      "LogoUrl": "logo_flashback_fm.png"
+    },
+    {
+      "Name": "Rádio 80 FM (Guarulhos/SP)",
+      "StreamUrl": "https://centova3.transmissaodigital.com:20030/stream",
+      "LogoUrl": "logo_radio80fm.png"
+    },
+    {
+      "Name": "Rádio Studio Flashback (Unaí/MG)",
+      "StreamUrl": "https://stream-204.surfernetwork.com/6gv76f1xruquv",
+      "LogoUrl": "logo_studio_flashback.png"
+    },
+    {
+      "Name": "Rádio Flashback (São Paulo/SP)",
+      "StreamUrl": "https://servidor27-1.brlogic.com:7012/live",
+      "LogoUrl": "logo_radio_flashback.jpg"
+    },
+    {
+      "Name": "Rádio Nostalgia FM (São Paulo/SP)",
+      "StreamUrl": "https://centova3.transmissaodigital.com:20034/;",
+      "LogoUrl": "logo_nostalgia_fm.png"
+    },
+    {
+      "Name": "Rádio Invicta FM HD (São Paulo/SP)",
+      "StreamUrl": "https://stream2.svrdedicado.org/8306/stream",
+      "LogoUrl": "logo_invicta_fm.png"
+    },
+    {
+      "Name": "Rádio Pool FM (São Paulo/SP)",
+      "StreamUrl": "https://radios.poolwebwork.com.br/8010/stream",
+      "LogoUrl": "logo_pool_fm.png"
+    },
+    {
+      "Name": "Rádio Antena1 FM (São Paulo/SP)",
+      "StreamUrl": "https://www.antena1.com.br/stream/stream/1",
+      "LogoUrl": "logo_antena1.png"
+    },
+    {
+      "Name": "Rádio Antena1 FM (Linhares/ES)",
+      "StreamUrl": "https://radio.saopaulo01.com.br/9710/stream",
+      "LogoUrl": "logo_antena1.png"
+    },
+    {
+      "Name": "Rádio Difusora FM (Colatina/ES)",
+      "StreamUrl": "https://r15.ciclano.io/proxy/zyiradio/stream",
+      "LogoUrl": "logo_difusora_colatina.png"
+    },
+    {
+      "Name": "Rádio Atitude FM (Linhares/ES)",
+      "StreamUrl": "https://wms5.webradios.com.br:18952/8952",
+      "LogoUrl": "logo_atitude_fm.png"
+    }
+  ]
 }
