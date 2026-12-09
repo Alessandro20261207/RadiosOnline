@@ -75,11 +75,6 @@
       "Name": "Rádio Atitude FM (Linhares/ES)",
       "StreamUrl": "https://wms5.webradios.com.br:18952/8952",
       "LogoUrl": "logo_atitude_fm.png"
-    },
-    {
-      "Name": "Rádio Freestyle Beat",
-      "StreamUrl": "https://cast3.midiazdx.com.br:7232/stream",
-      "LogoUrl": "logo_freestyle_beat.jpeg"
     }
   ]
 }
