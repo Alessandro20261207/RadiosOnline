@@ -80,6 +80,16 @@
       "Name": "Rádio Freestyle Beat",
       "StreamUrl": "https://cast3.midiazdx.com.br:7232/stream",
       "LogoUrl": "logo_freestyle_beat.jpeg"
+    },
+    {
+      "Name": "Rádio LAUT FM Freestyle",
+      "StreamUrl": "https://stream.laut.fm/freestyle?ref=radiode",
+      "LogoUrl": "logo_lautfm_freestyle.png"
+    },
+    {
+      "Name": "Rádio Freestyle Mania",
+      "StreamUrl": "https://stm2.srvif.com:8344/stream",
+      "LogoUrl": "logo_freestyle_mania.png"
     }
   ]
 }
